@@ -477,14 +477,23 @@
       .link .sub { display: block; font-weight: 500; font-size: 13.5px; color: #4a6f99; margin-top: 1px; }
       .link .arrow { flex: 0 0 auto; color: #7aa8cf; font-size: 18px; font-weight: 700; }
 
+      /* Apoie a Carlezinha: rosa meio transparente, igualzinho ao
+         vidro dos cards do piloto e da entrevista, pra o azul do
+         fundo aparecer através dele */
       .link.featured {
-        background: linear-gradient(120deg, #ffe9f2, #fff6fa);
-        border-color: #ffd3e4;
+        background: linear-gradient(120deg, rgba(255, 222, 238, .52), rgba(255, 190, 219, .36));
+        border-color: rgba(255, 211, 228, .6);
+        backdrop-filter: blur(12px) saturate(1.35);
+        -webkit-backdrop-filter: blur(12px) saturate(1.35);
+        box-shadow: 0 10px 26px rgba(2, 22, 56, .32);
         color: #7c1d47;
       }
+      .link.featured:hover, .link.featured:focus-visible {
+        background: linear-gradient(120deg, rgba(255, 222, 238, .66), rgba(255, 190, 219, .48));
+      }
       .link.featured .ico { background: linear-gradient(140deg, #f2a7c3, #e06a9c); }
-      .link.featured .sub { color: #b45a84; }
-      .link.featured .arrow { color: #e58bb1; }
+      .link.featured .sub { color: #8f2f5e; font-weight: 600; }
+      .link.featured .arrow { color: #c94f83; }
 
       /* Microfone de locutora 3D (card da entrevista) */
       .mic-wrap {
